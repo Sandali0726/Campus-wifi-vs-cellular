@@ -387,12 +387,12 @@ def main():
                      .rename("drops").reset_index())
     rs_md = md_table(rs.drop(columns=["run"]), ".1f")
     hc_md = handset_check(df)
-    (a.out_dir / "point_stats.md").write_text(ps_md)
-    (a.out_dir / "availability.md").write_text(av_md)
-    (a.out_dir / "correlations.md").write_text(corr_md)
-    (a.out_dir / "drops.md").write_text(drops_md)
-    (a.out_dir / "run_summary.md").write_text(rs_md)
-    (a.out_dir / "handset_check.md").write_text(hc_md)
+    (a.out_dir / "point_stats.md").write_text(ps_md, encoding="utf-8")
+    (a.out_dir / "availability.md").write_text(av_md, encoding="utf-8")
+    (a.out_dir / "correlations.md").write_text(corr_md, encoding="utf-8")
+    (a.out_dir / "drops.md").write_text(drops_md, encoding="utf-8")
+    (a.out_dir / "run_summary.md").write_text(rs_md, encoding="utf-8")
+    (a.out_dir / "handset_check.md").write_text(hc_md, encoding="utf-8")
 
     for m in METRICS:
         fig_route(agg, per_walk, m, a.out_dir / f"fig_route_{m}.png")
@@ -400,11 +400,15 @@ def main():
     fig_scatter(df, corr, a.out_dir / "fig_scatter.png")
 
     synthetic = any(r.startswith("SYNTHETIC") for r in df.run.unique())
+    try:
+        shown = a.data_dir.resolve().relative_to(ROOT)
+    except ValueError:
+        shown = a.data_dir
     summary = "\n".join([
         "# Analysis summary",
         "",
         "> **SYNTHETIC TEST DATA - not measurements.**\n" if synthetic else "",
-        f"Data: `{a.data_dir}` - {df.run.nunique()} runs, {(df.row_type == 'PROBE').sum()} probe rows. "
+        f"Data: `{shown}` - {df.run.nunique()} runs, {(df.row_type == 'PROBE').sum()} probe rows. "
         f"A probe counts as *at a point* if it is within {a.window:.0f} s after that point's waypoint tap.",
         "", "## Runs", "", rs_md,
         "## D3 - Mean ± SD per point (across walks)", "", av_md, ps_md,
@@ -416,7 +420,7 @@ def main():
         "## Figures", "",
         *[f"![{m}](fig_route_{m}.png)" for m in METRICS], "![timeseries](fig_timeseries.png)", "",
     ])
-    (a.out_dir / "summary.md").write_text(summary)
+    (a.out_dir / "summary.md").write_text(summary, encoding="utf-8")
     print(f"Done: {df.run.nunique()} runs -> {a.out_dir}")
 
 
