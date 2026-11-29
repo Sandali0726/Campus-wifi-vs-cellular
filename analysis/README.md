@@ -13,7 +13,8 @@ python analysis/analyse.py            # → analysis/output/
 | `fig_route_*.png` | the same values plotted along the route (thin lines show each walk) |
 | `fig_scatter.png`, `correlations.md` | **D4**: signal vs latency and vs speed, Pearson r and Spearman ρ per network |
 | `drops.md/.csv` | **D5**: every drop / switch / failed probe, with the point or segment where it happened |
-| `fig_timeseries.png` | every run against minutes since P1 ("plot all runs") |
+| `fig_timeseries.png` | every probe of every run against its position along the route ("plot all runs"); walks in both directions line up |
+| `availability.md/.csv` | probes OK / attempted at each point, per network and time slot (shows where a network failed) |
 | `run_summary.md` | per run: probes OK / failed / skipped, drops, data used, probe interval |
 | `handset_check.md` | the same network on phone A vs phone B (role-swap check) |
 | `summary.md` | everything above in one file |
@@ -21,7 +22,7 @@ python analysis/analyse.py            # → analysis/output/
 ## Method
 
 - **Position (ground truth):** a probe counts as *at Pk* if it falls within 40 s after the Pk tap
-  (`--window`). Other probes are labelled with the segment they were on, such as `P3→P4`.
+  (`--window`). Other probes are labelled with the segment they were on, in the order actually walked, such as `P3→P4` or `P4→P3` (walk 2 went P5 → P1).
 - **Signal:** `wifi_rssi` for Wi-Fi-role runs, `cell_dbm` for cellular-role runs.
 - **Latency:** the median of the 3 pings (`latency_median_ms`). **Speed:** `dl_mbps`.
 - **Mean ± SD:** first the mean of each walk at each point, then the mean and SD (ddof = 1) across
