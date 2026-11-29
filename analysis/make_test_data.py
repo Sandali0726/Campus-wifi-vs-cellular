@@ -105,7 +105,7 @@ def main():
                 role = "WIFI" if phone == wifi_phone else "CELL"
                 rows = make_run(phone, role, slot, walk, start, rng)
                 name = f"SYNTHETIC_{phone}_{role}_{slot}_walk{walk}_{start:%Y%m%d-%H%M%S}.csv"
-                with open(OUT / name, "w", newline="") as f:
+                with open(OUT / name, "w", newline="", encoding="utf-8") as f:
                     w = csv.DictWriter(f, fieldnames=HEADER)
                     w.writeheader()
                     w.writerows(rows)
