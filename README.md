@@ -32,7 +32,7 @@ Full tables and figures: run the analysis (below) and open `analysis/output/summ
 |---|---|
 | [`android-app/`](android-app/) | Kotlin Android app (the measurement instrument) |
 | [`server/`](server/) | Laptop probe server reached through a fixed ngrok URL |
-| [`data/raw/`](data/raw/) | Raw CSVs pulled from the phones — never edited by hand |
+| [`data/raw/`](data/raw/) | Raw CSVs pulled from the phones |
 | [`data/field-notes/`](data/field-notes/) | Walk logs for the six walks, and the templates |
 | [`analysis/`](analysis/) | `analyse.py` — rebuilds every table and figure from `data/raw/` |
 | [`docs/`](docs/) | [Field protocol](docs/PROTOCOL.md) and [CSV data dictionary](docs/DATA_DICTIONARY.md) |
