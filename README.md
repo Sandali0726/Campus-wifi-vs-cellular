@@ -1,7 +1,8 @@
 # Measuring Wi-Fi and Cellular Performance Along a University Route
 
 **Research question:** How do signal strength, latency and download speed change along a campus route
-(GTN Lab → Library, points P1–P5), how do Wi-Fi and cellular compare, and does this differ between an
+(GTN Lab → Library, points P1–P5)
+How do Wi-Fi and cellular compare, and does this differ between an
 off-peak (08:00–09:00) and a peak (12:30–13:30) time of day?
 
 Two identical Google Pixel 7 Pro phones (Android 16) were walked together: one with only Wi-Fi active
