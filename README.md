@@ -41,12 +41,12 @@ Full tables and figures: run the analysis (below) and open `analysis/output/summ
 
 ## How to reproduce
 
-1. **Server** — see [`server/README.md`](server/README.md) (start server, start ngrok on the static domain).
-2. **App** — open `android-app/` in Android Studio, build and install on both phones, enter the ngrok URL.
-3. **Walks** — follow [`docs/PROTOCOL.md`](docs/PROTOCOL.md); copy CSVs into `data/raw/`.
-4. **Analysis** — `pip install -r analysis/requirements.txt && python analysis/analyse.py`
+1. **Server** - see [`server/README.md`](server/README.md) (start server, start ngrok on the static domain).
+2. **App** - open `android-app/` in Android Studio, build and install on both phones, enter the ngrok URL.
+3. **Walks** - follow [`docs/PROTOCOL.md`](docs/PROTOCOL.md); copy CSVs into `data/raw/`.
+4. **Analysis** - `pip install -r analysis/requirements.txt && python analysis/analyse.py`
    → tables and figures in `analysis/output/`.
-5. **Data package** — `python report/make_package.py` → `CS4473_Group11_data_package.zip`.
+5. **Data package** - `python report/make_package.py` → `CS4473_Group11_data_package.zip`.
 
 ## Status
 
