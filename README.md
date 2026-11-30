@@ -1,8 +1,5 @@
 # Measuring Wi-Fi and Cellular Performance Along a University Route
 
-CS4473 Mobile Computing — Group Research Project (Assignment 2), **Option F: Mobile Network Measurement**
-Group 11: K.K.S. Kapuruge (220301V), W.S.S. Jayawardhana (220282K)
-
 **Research question:** How do signal strength, latency and download speed change along a campus route
 (GTN Lab → Library, points P1–P5), how do Wi-Fi and cellular compare, and does this differ between an
 off-peak (08:00–09:00) and a peak (12:30–13:30) time of day?
