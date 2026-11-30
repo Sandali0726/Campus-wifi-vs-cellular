@@ -52,13 +52,9 @@ Full tables and figures: run the analysis (below) and open `analysis/output/summ
 
 | Part | State |
 |---|---|
-| Probe server | done; used for all walks |
-| Android app | done; validated on both Pixel 7 Pro phones |
-| Data collection | done: 6 walks, 12 CSV files in `data/raw/` (27 Nov 2026) |
-| Analysis | done; outputs rebuilt from the real data |
-| Report | written in Google Docs, submitted as PDF; figures in `report/figures/` |
+| Probe server | used for all walks |
+| Android app | validated on both Pixel 7 Pro phones |
+| Data collection | 6 walks, 12 CSV files in `data/raw/` (27 Nov 2026) |
+| Analysis | outputs rebuilt from the real data |
+| Report |  submitted as PDF; figures in `report/figures/` |
 
-## Project tracking
-
-Work was split into GitHub issues; their drafts are in [`.github/issue-drafts/`](.github/issue-drafts/).
-AI use is recorded in [`AI_USAGE_LOG.md`](AI_USAGE_LOG.md).
