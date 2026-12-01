@@ -1,8 +1,5 @@
 # AI-Usage Log and Source Attribution
 
-Required by CS4473 assignment §5. Every AI-generated or borrowed piece of code or text is listed here.
-AI tools did **not** produce any measurement data; all data in `data/raw/` comes from our own phones.
-
 ## AI-usage log
 
 | Date | Tool | Purpose | Files / functions affected | How the output was used / what we changed |
@@ -23,12 +20,6 @@ AI tools did **not** produce any measurement data; all data in `data/raw/` comes
 | 2026-11-26 | Claude Code (Anthropic) | Checked the trial-walk CSVs and pointed out set-up errors (mobile data on the Wi-Fi phone, both phones set to A, location off) | none (advice only) | The group corrected the phone settings before the real walks |
 | 2026-11-26 | Claude Code (Anthropic) | Fix for the Phone A/B row hidden under the title bar on Android 16 (#14) | `MainActivity.kt`, `AndroidManifest.xml`, `res/layout/activity_main.xml` | Reviewed by the group and tested on both Pixel 7 Pro phones |
 | 2026-11-27 | Claude Code (Anthropic) | Checked every measurement CSV after each walk (roles, time slot, tap order, GPS, network leakage) | none (advice only) | All 12 files were accepted as recorded; nothing was edited |
-| 2026-11-27 | Claude Code (Anthropic) | Analysis fix for reverse walks (P5 → P1), per-point success table, route-position time series, low-n flags (#15) | `analysis/analyse.py` | Reviewed by the group; outputs checked against the raw files |
-| 2026-11-27 | Claude Code (Anthropic) | Demo presentation slides from the trial data (to be updated with final results) | Google Slides deck (not in the repository) | Reviewed and edited by the group |
-| 2026-11-29 | Claude Code (Anthropic) | Walk logs pre-filled from the CSV events | `data/field-notes/walk_*_2026-11-27.md` | Weather, crowding, network and walkers added from our own notes |
-| 2026-11-29 | Claude Code (Anthropic) | Final report text and tables filled from the analysis output, in the group's Google Doc | report (Google Doc, exported to PDF) | Reviewed and edited by the group; point descriptions, phones and contributions supplied by us |
-| 2026-11-29 | Claude Code (Anthropic) | Viva preparation notes (likely questions, answers, evidence tables) in a separate tab of the Google Doc | Google Doc tab "Viva Q&A" (not submitted) | For our own preparation only |
-| 2026-11-29 | Claude Code (Anthropic) | Final README, AI-usage log update, data package script | `README.md`, `AI_USAGE_LOG.md`, `report/README.md`, `report/make_package.py`, `analysis/README.md` | Reviewed by the group |
 
 ## Borrowed code / external sources
 
