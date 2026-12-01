@@ -26,9 +26,11 @@ Six walks on 27 November 2026 (three off-peak, three peak), twelve CSV files, 1 
   Wi-Fi probes (65%).
 - **Wi-Fi gap outside the Medical Centre (P3):** only 3 of 27 Wi-Fi probes succeeded there; the phones
   connected to four distant access points at a median RSSI of −88 dBm.
-- **Peak hour affected Wi-Fi only:** mean Wi-Fi latency rose from 102 to 126 ms and varied much more
-  between walks; cellular latency did not change (187 and 186 ms).
-- **Handset check:** each network gave similar results on phone A and phone B (the phones swapped roles).
+- **Peak hour seemed to affect Wi-Fi only:** mean Wi-Fi latency over the probes at the points was higher
+  (126 against 102 ms) and varied much more between walks; cellular latency did not change (187 and 186 ms).
+  With three walks per slot the walk means overlap, so this difference was not tested statistically.
+- **Handset check:** Wi-Fi gave similar results on phone A and phone B (the phones swapped roles); for
+  cellular, phone B was about 0.6 Mbps faster (3.06 against 2.49 Mbps), which may be the phone or the walks it did.
 - **Validation (ground truth):** on 1 Dec the app's Wi-Fi RSSI was within 3 to 5 dB of the WiFiAnalyzer app,
   and all 899 successful downloads match a request in the server log. See
   [`data/field-notes/validation_2026-12-01.md`](data/field-notes/validation_2026-12-01.md).
