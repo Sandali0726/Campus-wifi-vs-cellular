@@ -61,11 +61,12 @@ network exactly three times. Phone A was carried by K.K.S. Kapuruge and phone B 
 - [ ] Copy the day's `server/logs/server_log_<date>.csv` to `data/field-notes/`
 - [ ] Finish the walk log; commit both
 
-## Validation (once, before the first real walk)
+## Validation
 
-Fill in `data/field-notes/validation_template.md`:
-1. At 3 spots, compare the RSSI on the app screen with the RSSI shown by Android
-   (Settings → Network → Wi-Fi → network details, or a Wi-Fi analyser app).
+Fill in a copy of `data/field-notes/validation_template.md`. Done for this study in
+[`data/field-notes/validation_2026-12-01.md`](../data/field-notes/validation_2026-12-01.md):
+1. At 3 spots, compare the RSSI on the app screen with the RSSI shown by a Wi-Fi analyser app on the same phone
+   (we used WiFiAnalyzer on 1 Dec 2026; Pixel settings show no dBm value).
 2. For 5 downloads, compare `dl_bytes` and `dl_total_ms` in the CSV with the server log
    (bytes_sent must be 256000; the timestamps must line up).
 3. Turn Wi-Fi off and on during a test run, and check that `NET_LOST` / `NET_AVAILABLE` rows appear.
