@@ -35,8 +35,7 @@ Full tables and figures: run the analysis (below) and open `analysis/output/summ
 | [`data/raw/`](data/raw/) | Raw CSVs pulled from the phones |
 | [`data/field-notes/`](data/field-notes/) | Walk logs for the six walks, and the templates |
 | [`analysis/`](analysis/) | `analyse.py` — rebuilds every table and figure from `data/raw/` |
-| [`docs/`](docs/) | [Field protocol](docs/PROTOCOL.md) and [CSV data dictionary](docs/DATA_DICTIONARY.md) |
-| [`report/`](report/) | Report figures, the report PDF and `make_package.py` (builds the data package ZIP) |
+| [`docs/`](docs/) | [Field protocol](docs/PROTOCOL.md), [CSV data dictionary](docs/DATA_DICTIONARY.md), report figures, the report PDF and `make_package.py` (builds the data package ZIP) |
 | [`AI_USAGE_LOG.md`](AI_USAGE_LOG.md) | AI tools used, for what, and how the output was used |
 
 ## How to reproduce
@@ -46,7 +45,7 @@ Full tables and figures: run the analysis (below) and open `analysis/output/summ
 3. **Walks** - follow [`docs/PROTOCOL.md`](docs/PROTOCOL.md); copy CSVs into `data/raw/`.
 4. **Analysis** - `pip install -r analysis/requirements.txt && python analysis/analyse.py`
    → tables and figures in `analysis/output/`.
-5. **Data package** - `python report/make_package.py` → `CS4473_Group11_data_package.zip`.
+5. **Data package** - `python docs/make_package.py` → `CS4473_Group11_data_package.zip`.
 
 ## Status
 
@@ -56,5 +55,5 @@ Full tables and figures: run the analysis (below) and open `analysis/output/summ
 | Android app | validated on both Pixel 7 Pro phones |
 | Data collection | 6 walks, 12 CSV files in `data/raw/` (27 Nov 2026) |
 | Analysis | outputs rebuilt from the real data |
-| Report |  submitted as PDF; figures in `report/figures/` |
+| Report |  submitted as PDF; figures in `docs/figures/` |
 

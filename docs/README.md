@@ -1,4 +1,8 @@
-# Report
+# Docs
+
+`PROTOCOL.md` is the field protocol and `DATA_DICTIONARY.md` explains every CSV column.
+
+## Report
 
 The report was written in Google Docs (two-column layout, 3–4 pages, sections as required by the
 assignment §5) and is submitted as a PDF. Save the final PDF here as
@@ -19,5 +23,5 @@ Every number in the report comes from `analysis/output/summary.md`, produced by
 
 ```bash
 python analysis/analyse.py        # rebuilds analysis/output/ from data/raw/
-python report/make_package.py     # writes CS4473_Group11_data_package.zip in the repository root
+python docs/make_package.py       # writes CS4473_Group11_data_package.zip in the repository root
 ```
