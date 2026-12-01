@@ -2,7 +2,7 @@
 
 ## Declaration
 
-- **Tool:** Claude Code (Anthropic), the only AI tool used.
+- **Tool:** Claude Code (Anthropic).
 - **Scope:** code generation and refactoring (Android app, probe server, analysis script), debugging from logs and
   CSV files, checking the measurement files after each walk, and drafting documentation.
 - **Not delegated to AI:** the physical experiment (choosing the route and points, carrying the phones on every walk,
